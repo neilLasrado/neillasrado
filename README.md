@@ -1,16 +1,17 @@
-### Hi there 👋
+### Hi, I'm Neil
 
-<!--
-**neilLasrado/neillasrado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Head of Product at [SwitchOn](https://switchon.io) in Bengaluru, where we build machine vision inspection systems for manufacturing. I started out as an engineer and still write code most weeks.
 
-Here are some ideas to get you started:
+#### Open source
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **[ERPNext](https://github.com/frappe/erpnext)**, the open source ERP with 40k+ stars. I contributed from 2014 to 2018: [531 commits](https://github.com/frappe/erpnext/commits?author=neilLasrado) and [266 merged pull requests](https://github.com/frappe/erpnext/pulls?q=is%3Apr+author%3AneilLasrado+is%3Amerged).
+- **[Pranali](https://github.com/RotaractIndia/pranali_reloaded)** for Rotaract India, built on the Frappe framework.
+- Work on Frappe, ERPNext and Chatwoot forks at [Bloomstack](https://github.com/Bloomstack).
+
+#### What I work with now
+
+Machine vision (cameras, optics, lighting, anomaly detection), Python, GitHub Actions, and AI-assisted developer tooling.
+
+#### Find me
+
+[switchon.io](https://switchon.io) · [@neillasrado](https://twitter.com/neillasrado)
