@@ -12,4 +12,4 @@ Before that I was at [Frappe](https://github.com/frappe) from 2014 to 2017, buil
 
 These days I work with machine vision, Python, GitHub Actions and AI-assisted developer tooling.
 
-The full story is at [neillasrado.github.io](https://neillasrado.github.io) · [LinkedIn](https://www.linkedin.com/in/neillasrado/) · [@neillasrado](https://twitter.com/neillasrado)
+The full story is at [lasrado.net](https://lasrado.net) · [LinkedIn](https://www.linkedin.com/in/neillasrado/) · [@neillasrado](https://twitter.com/neillasrado)
